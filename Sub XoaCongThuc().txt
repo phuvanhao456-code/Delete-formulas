@@ -1,0 +1,15 @@
+Sub XoaCongThuc()
+
+Dim rng As Range
+
+For Each rng In Selection
+
+    If rng.HasFormula Then
+        rng.Value = rng.Value
+    End If
+
+Next rng
+
+MsgBox "Done"
+
+End Sub

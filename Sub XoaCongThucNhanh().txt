@@ -1,0 +1,9 @@
+Sub XoaCongThucNhanh()
+
+With ActiveSheet.UsedRange
+    .Value = .Value
+End With
+
+MsgBox "Done"
+
+End Sub

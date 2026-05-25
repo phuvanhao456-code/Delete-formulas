@@ -1,0 +1,15 @@
+Sub XoaCongThucToanSheet()
+
+Dim cell As Range
+
+For Each cell In ActiveSheet.UsedRange
+
+    If cell.HasFormula Then
+        cell.Value = cell.Value
+    End If
+
+Next cell
+
+MsgBox "DONE"
+
+End Sub
